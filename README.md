@@ -6,7 +6,7 @@ A quantitative pricing and market-inefficiency detection pipeline built in Pytho
 
 All theoretical derivations, methodology, code walkthroughs, and empirical results are documented directly in the main Jupyter Notebook:
 
-👉 **[View the Full Analysis & Documentation (`nazwa_twojego_notebooka.ipynb`)](./nazwa_twojego_notebooka.ipynb)**
+👉 **[View the Full Analysis & Documentation (`notebook.ipynb`)](./notebook.ipynb)**
 
 ## Disclaimer
 
