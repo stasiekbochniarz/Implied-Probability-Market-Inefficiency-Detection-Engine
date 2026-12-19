@@ -1,0 +1,1012 @@
+scraped_at,sport,event_id,commence_time,home_team,away_team,bookmaker_key,bookmaker,market,outcome,price
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,Pinnacle,h2h,Brighton and Hove Albion,1.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,Pinnacle,h2h,Ipswich Town,9.03
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pinnacle,Pinnacle,h2h,Draw,5.56
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_fr,Unibet (FR),h2h,Brighton and Hove Albion,1.27
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_fr,Unibet (FR),h2h,Ipswich Town,7.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_fr,Unibet (FR),h2h,Draw,5.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,codere_it,Codere (IT),h2h,Brighton and Hove Albion,1.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,codere_it,Codere (IT),h2h,Ipswich Town,8.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,codere_it,Codere (IT),h2h,Draw,5.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,sport888,888sport,h2h,Brighton and Hove Albion,1.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,sport888,888sport,h2h,Ipswich Town,8.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,sport888,888sport,h2h,Draw,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_fr,Winamax (FR),h2h,Brighton and Hove Albion,1.29
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_fr,Winamax (FR),h2h,Ipswich Town,7.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_fr,Winamax (FR),h2h,Draw,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,onexbet,1xBet,h2h,Brighton and Hove Albion,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,onexbet,1xBet,h2h,Ipswich Town,9.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,onexbet,1xBet,h2h,Draw,5.74
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_de,Winamax (DE),h2h,Brighton and Hove Albion,1.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_de,Winamax (DE),h2h,Ipswich Town,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,winamax_de,Winamax (DE),h2h,Draw,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,marathonbet,Marathon Bet,h2h,Brighton and Hove Albion,1.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,marathonbet,Marathon Bet,h2h,Ipswich Town,9.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,marathonbet,Marathon Bet,h2h,Draw,5.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,tipico_de,Tipico,h2h,Brighton and Hove Albion,1.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,tipico_de,Tipico,h2h,Ipswich Town,9.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,tipico_de,Tipico,h2h,Draw,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betclic_fr,Betclic (FR),h2h,Brighton and Hove Albion,1.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betclic_fr,Betclic (FR),h2h,Ipswich Town,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betclic_fr,Betclic (FR),h2h,Draw,5.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,mybookieag,MyBookie.ag,h2h,Brighton and Hove Albion,1.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,mybookieag,MyBookie.ag,h2h,Ipswich Town,8.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,mybookieag,MyBookie.ag,h2h,Draw,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h,Brighton and Hove Albion,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h,Ipswich Town,10.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h,Draw,6.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h_lay,Brighton and Hove Albion,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h_lay,Ipswich Town,10.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betfair_ex_eu,Betfair,h2h_lay,Draw,6.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_se,Unibet (SE),h2h,Brighton and Hove Albion,1.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_se,Unibet (SE),h2h,Ipswich Town,10.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_se,Unibet (SE),h2h,Draw,6.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pmu_fr,PMU (FR),h2h,Brighton and Hove Albion,1.24
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pmu_fr,PMU (FR),h2h,Ipswich Town,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,pmu_fr,PMU (FR),h2h,Draw,5.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_nl,Unibet (NL),h2h,Brighton and Hove Albion,1.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_nl,Unibet (NL),h2h,Ipswich Town,10.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,unibet_nl,Unibet (NL),h2h,Draw,6.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,leovegas_se,LeoVegas (SE),h2h,Brighton and Hove Albion,1.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,leovegas_se,LeoVegas (SE),h2h,Ipswich Town,9.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,leovegas_se,LeoVegas (SE),h2h,Draw,5.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,williamhill,William Hill,h2h,Brighton and Hove Albion,1.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,williamhill,William Hill,h2h,Ipswich Town,8.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,williamhill,William Hill,h2h,Draw,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betsson,Betsson,h2h,Brighton and Hove Albion,1.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betsson,Betsson,h2h,Ipswich Town,9.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betsson,Betsson,h2h,Draw,5.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,nordicbet,Nordic Bet,h2h,Brighton and Hove Albion,1.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,nordicbet,Nordic Bet,h2h,Ipswich Town,9.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,nordicbet,Nordic Bet,h2h,Draw,5.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,everygame,Everygame,h2h,Brighton and Hove Albion,1.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,everygame,Everygame,h2h,Ipswich Town,8.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,everygame,Everygame,h2h,Draw,5.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,coolbet,Coolbet,h2h,Brighton and Hove Albion,1.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,coolbet,Coolbet,h2h,Ipswich Town,10.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,coolbet,Coolbet,h2h,Draw,5.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h,Brighton and Hove Albion,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h,Ipswich Town,10.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h,Draw,6.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h_lay,Brighton and Hove Albion,1.37
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h_lay,Ipswich Town,10.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,matchbook,Matchbook,h2h_lay,Draw,6.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,gtbets,GTbets,h2h,Brighton and Hove Albion,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,gtbets,GTbets,h2h,Ipswich Town,9.04
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,gtbets,GTbets,h2h,Draw,5.51
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betonlineag,BetOnline.ag,h2h,Brighton and Hove Albion,1.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betonlineag,BetOnline.ag,h2h,Ipswich Town,9.49
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betonlineag,BetOnline.ag,h2h,Draw,5.77
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betanysports,BetAnything,h2h,Brighton and Hove Albion,1.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betanysports,BetAnything,h2h,Ipswich Town,8.74
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,betanysports,BetAnything,h2h,Draw,5.51
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,Pinnacle,h2h,Crystal Palace,3.11
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,Pinnacle,h2h,Sunderland,2.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pinnacle,Pinnacle,h2h,Draw,3.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_fr,Unibet (FR),h2h,Crystal Palace,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_fr,Unibet (FR),h2h,Sunderland,2.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_fr,Unibet (FR),h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,codere_it,Codere (IT),h2h,Crystal Palace,3.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,codere_it,Codere (IT),h2h,Sunderland,2.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,codere_it,Codere (IT),h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,sport888,888sport,h2h,Crystal Palace,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,sport888,888sport,h2h,Sunderland,2.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,sport888,888sport,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_fr,Winamax (FR),h2h,Crystal Palace,2.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_fr,Winamax (FR),h2h,Sunderland,2.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_fr,Winamax (FR),h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,onexbet,1xBet,h2h,Crystal Palace,3.13
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,onexbet,1xBet,h2h,Sunderland,2.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,onexbet,1xBet,h2h,Draw,3.47
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_de,Winamax (DE),h2h,Crystal Palace,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_de,Winamax (DE),h2h,Sunderland,2.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,winamax_de,Winamax (DE),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,marathonbet,Marathon Bet,h2h,Crystal Palace,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,marathonbet,Marathon Bet,h2h,Sunderland,2.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,marathonbet,Marathon Bet,h2h,Draw,3.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,tipico_de,Tipico,h2h,Crystal Palace,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,tipico_de,Tipico,h2h,Sunderland,2.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,tipico_de,Tipico,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betclic_fr,Betclic (FR),h2h,Crystal Palace,2.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betclic_fr,Betclic (FR),h2h,Sunderland,2.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betclic_fr,Betclic (FR),h2h,Draw,3.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,mybookieag,MyBookie.ag,h2h,Crystal Palace,2.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,mybookieag,MyBookie.ag,h2h,Sunderland,2.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,mybookieag,MyBookie.ag,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h,Crystal Palace,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h,Sunderland,2.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h_lay,Crystal Palace,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h_lay,Sunderland,2.54
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betfair_ex_eu,Betfair,h2h_lay,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pmu_fr,PMU (FR),h2h,Crystal Palace,2.88
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pmu_fr,PMU (FR),h2h,Sunderland,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,pmu_fr,PMU (FR),h2h,Draw,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,leovegas_se,LeoVegas (SE),h2h,Crystal Palace,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,leovegas_se,LeoVegas (SE),h2h,Sunderland,2.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,leovegas_se,LeoVegas (SE),h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_nl,Unibet (NL),h2h,Crystal Palace,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_nl,Unibet (NL),h2h,Sunderland,2.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_nl,Unibet (NL),h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_se,Unibet (SE),h2h,Crystal Palace,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_se,Unibet (SE),h2h,Sunderland,2.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,unibet_se,Unibet (SE),h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,williamhill,William Hill,h2h,Crystal Palace,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,williamhill,William Hill,h2h,Sunderland,2.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,williamhill,William Hill,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,nordicbet,Nordic Bet,h2h,Crystal Palace,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,nordicbet,Nordic Bet,h2h,Sunderland,2.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,nordicbet,Nordic Bet,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betsson,Betsson,h2h,Crystal Palace,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betsson,Betsson,h2h,Sunderland,2.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betsson,Betsson,h2h,Draw,3.24
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,everygame,Everygame,h2h,Crystal Palace,2.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,everygame,Everygame,h2h,Sunderland,2.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,everygame,Everygame,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,coolbet,Coolbet,h2h,Crystal Palace,3.19
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,coolbet,Coolbet,h2h,Sunderland,2.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,coolbet,Coolbet,h2h,Draw,3.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h,Crystal Palace,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h,Sunderland,2.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h_lay,Crystal Palace,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h_lay,Sunderland,2.54
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,matchbook,Matchbook,h2h_lay,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,gtbets,GTbets,h2h,Crystal Palace,3.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,gtbets,GTbets,h2h,Sunderland,2.27
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,gtbets,GTbets,h2h,Draw,3.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betonlineag,BetOnline.ag,h2h,Crystal Palace,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betonlineag,BetOnline.ag,h2h,Sunderland,2.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betonlineag,BetOnline.ag,h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betanysports,BetAnything,h2h,Crystal Palace,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betanysports,BetAnything,h2h,Sunderland,2.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,betanysports,BetAnything,h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,Pinnacle,h2h,Everton,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,Pinnacle,h2h,Nottingham Forest,2.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pinnacle,Pinnacle,h2h,Draw,3.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_fr,Unibet (FR),h2h,Everton,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_fr,Unibet (FR),h2h,Nottingham Forest,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_fr,Unibet (FR),h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,codere_it,Codere (IT),h2h,Everton,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,codere_it,Codere (IT),h2h,Nottingham Forest,2.12
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,codere_it,Codere (IT),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,sport888,888sport,h2h,Everton,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,sport888,888sport,h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,sport888,888sport,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_fr,Winamax (FR),h2h,Everton,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_fr,Winamax (FR),h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_fr,Winamax (FR),h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,onexbet,1xBet,h2h,Everton,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,onexbet,1xBet,h2h,Nottingham Forest,2.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,onexbet,1xBet,h2h,Draw,3.49
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_de,Winamax (DE),h2h,Everton,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_de,Winamax (DE),h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,winamax_de,Winamax (DE),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,tipico_de,Tipico,h2h,Everton,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,tipico_de,Tipico,h2h,Nottingham Forest,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,tipico_de,Tipico,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betclic_fr,Betclic (FR),h2h,Everton,3.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betclic_fr,Betclic (FR),h2h,Nottingham Forest,2.07
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betclic_fr,Betclic (FR),h2h,Draw,3.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,mybookieag,MyBookie.ag,h2h,Everton,3.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,mybookieag,MyBookie.ag,h2h,Nottingham Forest,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,mybookieag,MyBookie.ag,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h,Everton,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h,Nottingham Forest,2.24
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h_lay,Everton,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h_lay,Nottingham Forest,2.26
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betfair_ex_eu,Betfair,h2h_lay,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pmu_fr,PMU (FR),h2h,Everton,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pmu_fr,PMU (FR),h2h,Nottingham Forest,1.93
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,pmu_fr,PMU (FR),h2h,Draw,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_nl,Unibet (NL),h2h,Everton,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_nl,Unibet (NL),h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_nl,Unibet (NL),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,leovegas_se,LeoVegas (SE),h2h,Everton,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,leovegas_se,LeoVegas (SE),h2h,Nottingham Forest,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,leovegas_se,LeoVegas (SE),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_se,Unibet (SE),h2h,Everton,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_se,Unibet (SE),h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,unibet_se,Unibet (SE),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,williamhill,William Hill,h2h,Everton,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,williamhill,William Hill,h2h,Nottingham Forest,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,williamhill,William Hill,h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betsson,Betsson,h2h,Everton,3.54
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betsson,Betsson,h2h,Nottingham Forest,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betsson,Betsson,h2h,Draw,3.29
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,nordicbet,Nordic Bet,h2h,Everton,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,nordicbet,Nordic Bet,h2h,Nottingham Forest,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,nordicbet,Nordic Bet,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,everygame,Everygame,h2h,Everton,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,everygame,Everygame,h2h,Nottingham Forest,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,everygame,Everygame,h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,coolbet,Coolbet,h2h,Everton,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,coolbet,Coolbet,h2h,Nottingham Forest,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,coolbet,Coolbet,h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h,Everton,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h,Nottingham Forest,2.24
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h_lay,Everton,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h_lay,Nottingham Forest,2.26
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,matchbook,Matchbook,h2h_lay,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,gtbets,GTbets,h2h,Everton,3.61
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,gtbets,GTbets,h2h,Nottingham Forest,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,gtbets,GTbets,h2h,Draw,3.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,marathonbet,Marathon Bet,h2h,Everton,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,marathonbet,Marathon Bet,h2h,Nottingham Forest,2.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,marathonbet,Marathon Bet,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betonlineag,BetOnline.ag,h2h,Everton,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betonlineag,BetOnline.ag,h2h,Nottingham Forest,2.13
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betonlineag,BetOnline.ag,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betanysports,BetAnything,h2h,Everton,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betanysports,BetAnything,h2h,Nottingham Forest,2.13
+2026-12-19T19:49:51.716869+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,betanysports,BetAnything,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,Pinnacle,h2h,Arsenal,1.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,Pinnacle,h2h,Manchester United,7.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pinnacle,Pinnacle,h2h,Draw,5.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_fr,Unibet (FR),h2h,Arsenal,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_fr,Unibet (FR),h2h,Manchester United,6.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_fr,Unibet (FR),h2h,Draw,5.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,codere_it,Codere (IT),h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,codere_it,Codere (IT),h2h,Manchester United,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,codere_it,Codere (IT),h2h,Draw,5.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_fr,Winamax (FR),h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_fr,Winamax (FR),h2h,Manchester United,5.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_fr,Winamax (FR),h2h,Draw,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,onexbet,1xBet,h2h,Arsenal,1.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,onexbet,1xBet,h2h,Manchester United,7.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,onexbet,1xBet,h2h,Draw,5.58
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_de,Winamax (DE),h2h,Arsenal,1.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_de,Winamax (DE),h2h,Manchester United,6.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,winamax_de,Winamax (DE),h2h,Draw,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,marathonbet,Marathon Bet,h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,marathonbet,Marathon Bet,h2h,Manchester United,7.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,marathonbet,Marathon Bet,h2h,Draw,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,tipico_de,Tipico,h2h,Arsenal,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,tipico_de,Tipico,h2h,Manchester United,7.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,tipico_de,Tipico,h2h,Draw,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betclic_fr,Betclic (FR),h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betclic_fr,Betclic (FR),h2h,Manchester United,6.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betclic_fr,Betclic (FR),h2h,Draw,5.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,mybookieag,MyBookie.ag,h2h,Arsenal,1.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,mybookieag,MyBookie.ag,h2h,Manchester United,6.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,mybookieag,MyBookie.ag,h2h,Draw,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h,Arsenal,1.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h,Manchester United,7.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h,Draw,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h_lay,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h_lay,Manchester United,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betfair_ex_eu,Betfair,h2h_lay,Draw,5.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pmu_fr,PMU (FR),h2h,Arsenal,1.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pmu_fr,PMU (FR),h2h,Manchester United,6.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,pmu_fr,PMU (FR),h2h,Draw,4.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,leovegas_se,LeoVegas (SE),h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,leovegas_se,LeoVegas (SE),h2h,Manchester United,7.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,leovegas_se,LeoVegas (SE),h2h,Draw,5.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_nl,Unibet (NL),h2h,Arsenal,1.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_nl,Unibet (NL),h2h,Manchester United,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_nl,Unibet (NL),h2h,Draw,5.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_se,Unibet (SE),h2h,Arsenal,1.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_se,Unibet (SE),h2h,Manchester United,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,unibet_se,Unibet (SE),h2h,Draw,5.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,sport888,888sport,h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,sport888,888sport,h2h,Manchester United,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,sport888,888sport,h2h,Draw,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,williamhill,William Hill,h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,williamhill,William Hill,h2h,Manchester United,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,williamhill,William Hill,h2h,Draw,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,nordicbet,Nordic Bet,h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,nordicbet,Nordic Bet,h2h,Manchester United,7.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,nordicbet,Nordic Bet,h2h,Draw,5.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betsson,Betsson,h2h,Arsenal,1.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betsson,Betsson,h2h,Manchester United,7.67
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betsson,Betsson,h2h,Draw,5.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,everygame,Everygame,h2h,Arsenal,1.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,everygame,Everygame,h2h,Manchester United,6.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,everygame,Everygame,h2h,Draw,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,coolbet,Coolbet,h2h,Arsenal,1.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,coolbet,Coolbet,h2h,Manchester United,7.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,coolbet,Coolbet,h2h,Draw,5.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h,Arsenal,1.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h,Manchester United,7.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h,Draw,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h_lay,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h_lay,Manchester United,8.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,matchbook,Matchbook,h2h_lay,Draw,5.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,gtbets,GTbets,h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,gtbets,GTbets,h2h,Manchester United,7.23
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,gtbets,GTbets,h2h,Draw,5.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betonlineag,BetOnline.ag,h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betonlineag,BetOnline.ag,h2h,Manchester United,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betonlineag,BetOnline.ag,h2h,Draw,5.72
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betanysports,BetAnything,h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betanysports,BetAnything,h2h,Manchester United,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,betanysports,BetAnything,h2h,Draw,5.72
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,Pinnacle,h2h,Aston Villa,3.37
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,Pinnacle,h2h,Chelsea,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pinnacle,Pinnacle,h2h,Draw,3.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_fr,Unibet (FR),h2h,Aston Villa,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_fr,Unibet (FR),h2h,Chelsea,1.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_fr,Unibet (FR),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,codere_it,Codere (IT),h2h,Aston Villa,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,codere_it,Codere (IT),h2h,Chelsea,2.06
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,codere_it,Codere (IT),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_fr,Winamax (FR),h2h,Aston Villa,2.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_fr,Winamax (FR),h2h,Chelsea,1.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_fr,Winamax (FR),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,onexbet,1xBet,h2h,Aston Villa,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,onexbet,1xBet,h2h,Chelsea,2.04
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,onexbet,1xBet,h2h,Draw,4.03
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_de,Winamax (DE),h2h,Aston Villa,3.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_de,Winamax (DE),h2h,Chelsea,1.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,winamax_de,Winamax (DE),h2h,Draw,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,marathonbet,Marathon Bet,h2h,Aston Villa,3.52
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,marathonbet,Marathon Bet,h2h,Chelsea,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,marathonbet,Marathon Bet,h2h,Draw,3.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,tipico_de,Tipico,h2h,Aston Villa,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,tipico_de,Tipico,h2h,Chelsea,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,tipico_de,Tipico,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betclic_fr,Betclic (FR),h2h,Aston Villa,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betclic_fr,Betclic (FR),h2h,Chelsea,1.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betclic_fr,Betclic (FR),h2h,Draw,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,mybookieag,MyBookie.ag,h2h,Aston Villa,3.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,mybookieag,MyBookie.ag,h2h,Chelsea,2.01
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,mybookieag,MyBookie.ag,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h,Aston Villa,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h,Chelsea,2.14
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h_lay,Aston Villa,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h_lay,Chelsea,2.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betfair_ex_eu,Betfair,h2h_lay,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pmu_fr,PMU (FR),h2h,Aston Villa,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pmu_fr,PMU (FR),h2h,Chelsea,1.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,pmu_fr,PMU (FR),h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,leovegas_se,LeoVegas (SE),h2h,Aston Villa,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,leovegas_se,LeoVegas (SE),h2h,Chelsea,1.96
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,leovegas_se,LeoVegas (SE),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_nl,Unibet (NL),h2h,Aston Villa,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_nl,Unibet (NL),h2h,Chelsea,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_nl,Unibet (NL),h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_se,Unibet (SE),h2h,Aston Villa,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_se,Unibet (SE),h2h,Chelsea,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,unibet_se,Unibet (SE),h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,sport888,888sport,h2h,Aston Villa,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,sport888,888sport,h2h,Chelsea,1.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,sport888,888sport,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,williamhill,William Hill,h2h,Aston Villa,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,williamhill,William Hill,h2h,Chelsea,1.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,williamhill,William Hill,h2h,Draw,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,nordicbet,Nordic Bet,h2h,Aston Villa,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,nordicbet,Nordic Bet,h2h,Chelsea,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,nordicbet,Nordic Bet,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betsson,Betsson,h2h,Aston Villa,3.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betsson,Betsson,h2h,Chelsea,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betsson,Betsson,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,coolbet,Coolbet,h2h,Aston Villa,3.52
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,coolbet,Coolbet,h2h,Chelsea,2.07
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,coolbet,Coolbet,h2h,Draw,3.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,everygame,Everygame,h2h,Aston Villa,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,everygame,Everygame,h2h,Chelsea,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,everygame,Everygame,h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h,Aston Villa,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h,Chelsea,2.14
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h_lay,Aston Villa,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h_lay,Chelsea,2.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,matchbook,Matchbook,h2h_lay,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,gtbets,GTbets,h2h,Aston Villa,3.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,gtbets,GTbets,h2h,Chelsea,1.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,gtbets,GTbets,h2h,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betanysports,BetAnything,h2h,Aston Villa,3.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betanysports,BetAnything,h2h,Chelsea,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betanysports,BetAnything,h2h,Draw,3.81
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betonlineag,BetOnline.ag,h2h,Aston Villa,3.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betonlineag,BetOnline.ag,h2h,Chelsea,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,betonlineag,BetOnline.ag,h2h,Draw,3.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_de,Winamax (DE),h2h,Aston Villa,2.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_de,Winamax (DE),h2h,Leeds United,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_de,Winamax (DE),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_fr,Winamax (FR),h2h,Aston Villa,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_fr,Winamax (FR),h2h,Leeds United,2.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,winamax_fr,Winamax (FR),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,onexbet,1xBet,h2h,Aston Villa,2.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,onexbet,1xBet,h2h,Leeds United,3.12
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,onexbet,1xBet,h2h,Draw,3.58
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,marathonbet,Marathon Bet,h2h,Aston Villa,2.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,marathonbet,Marathon Bet,h2h,Leeds United,3.04
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,marathonbet,Marathon Bet,h2h,Draw,3.48
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,sport888,888sport,h2h,Aston Villa,2.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,sport888,888sport,h2h,Leeds United,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,sport888,888sport,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,williamhill,William Hill,h2h,Aston Villa,2.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,williamhill,William Hill,h2h,Leeds United,2.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,williamhill,William Hill,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_fr,Unibet (FR),h2h,Aston Villa,2.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_fr,Unibet (FR),h2h,Leeds United,2.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_fr,Unibet (FR),h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,mybookieag,MyBookie.ag,h2h,Aston Villa,2.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,mybookieag,MyBookie.ag,h2h,Leeds United,2.98
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,mybookieag,MyBookie.ag,h2h,Draw,3.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betclic_fr,Betclic (FR),h2h,Aston Villa,2.17
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betclic_fr,Betclic (FR),h2h,Leeds United,2.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betclic_fr,Betclic (FR),h2h,Draw,3.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h,Aston Villa,2.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h,Leeds United,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h_lay,Aston Villa,2.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h_lay,Leeds United,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betfair_ex_eu,Betfair,h2h_lay,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,tipico_de,Tipico,h2h,Aston Villa,2.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,tipico_de,Tipico,h2h,Leeds United,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,tipico_de,Tipico,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,Pinnacle,h2h,Aston Villa,2.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,Pinnacle,h2h,Leeds United,3.07
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pinnacle,Pinnacle,h2h,Draw,3.47
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_nl,Unibet (NL),h2h,Aston Villa,2.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_nl,Unibet (NL),h2h,Leeds United,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_nl,Unibet (NL),h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pmu_fr,PMU (FR),h2h,Aston Villa,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pmu_fr,PMU (FR),h2h,Leeds United,2.88
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,pmu_fr,PMU (FR),h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_se,Unibet (SE),h2h,Aston Villa,2.28
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_se,Unibet (SE),h2h,Leeds United,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,unibet_se,Unibet (SE),h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,leovegas_se,LeoVegas (SE),h2h,Aston Villa,2.23
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,leovegas_se,LeoVegas (SE),h2h,Leeds United,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,leovegas_se,LeoVegas (SE),h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betsson,Betsson,h2h,Aston Villa,2.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betsson,Betsson,h2h,Leeds United,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,betsson,Betsson,h2h,Draw,3.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,nordicbet,Nordic Bet,h2h,Aston Villa,2.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,nordicbet,Nordic Bet,h2h,Leeds United,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,nordicbet,Nordic Bet,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h,Aston Villa,2.36
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h,Leeds United,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h_lay,Aston Villa,2.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h_lay,Leeds United,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,matchbook,Matchbook,h2h_lay,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,marathonbet,Marathon Bet,h2h,Bournemouth,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,marathonbet,Marathon Bet,h2h,Tottenham Hotspur,2.14
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,marathonbet,Marathon Bet,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_fr,Unibet (FR),h2h,Bournemouth,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_fr,Unibet (FR),h2h,Tottenham Hotspur,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_fr,Unibet (FR),h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betclic_fr,Betclic (FR),h2h,Bournemouth,3.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betclic_fr,Betclic (FR),h2h,Tottenham Hotspur,2.03
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betclic_fr,Betclic (FR),h2h,Draw,3.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_fr,Winamax (FR),h2h,Bournemouth,3.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_fr,Winamax (FR),h2h,Tottenham Hotspur,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_fr,Winamax (FR),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_de,Winamax (DE),h2h,Bournemouth,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_de,Winamax (DE),h2h,Tottenham Hotspur,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,winamax_de,Winamax (DE),h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,onexbet,1xBet,h2h,Bournemouth,3.49
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,onexbet,1xBet,h2h,Tottenham Hotspur,2.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,onexbet,1xBet,h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,sport888,888sport,h2h,Bournemouth,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,sport888,888sport,h2h,Tottenham Hotspur,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,sport888,888sport,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,mybookieag,MyBookie.ag,h2h,Bournemouth,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,mybookieag,MyBookie.ag,h2h,Tottenham Hotspur,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,mybookieag,MyBookie.ag,h2h,Draw,3.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h,Bournemouth,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h,Tottenham Hotspur,2.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h_lay,Bournemouth,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h_lay,Tottenham Hotspur,2.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betfair_ex_eu,Betfair,h2h_lay,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,tipico_de,Tipico,h2h,Bournemouth,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,tipico_de,Tipico,h2h,Tottenham Hotspur,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,tipico_de,Tipico,h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,williamhill,William Hill,h2h,Bournemouth,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,williamhill,William Hill,h2h,Tottenham Hotspur,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,williamhill,William Hill,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,Pinnacle,h2h,Bournemouth,3.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,Pinnacle,h2h,Tottenham Hotspur,2.11
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pinnacle,Pinnacle,h2h,Draw,3.63
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,leovegas_se,LeoVegas (SE),h2h,Bournemouth,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,leovegas_se,LeoVegas (SE),h2h,Tottenham Hotspur,2.14
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,leovegas_se,LeoVegas (SE),h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_nl,Unibet (NL),h2h,Bournemouth,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_nl,Unibet (NL),h2h,Tottenham Hotspur,2.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_nl,Unibet (NL),h2h,Draw,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pmu_fr,PMU (FR),h2h,Bournemouth,3.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pmu_fr,PMU (FR),h2h,Tottenham Hotspur,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,pmu_fr,PMU (FR),h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_se,Unibet (SE),h2h,Bournemouth,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_se,Unibet (SE),h2h,Tottenham Hotspur,2.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,unibet_se,Unibet (SE),h2h,Draw,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betsson,Betsson,h2h,Bournemouth,3.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betsson,Betsson,h2h,Tottenham Hotspur,2.12
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,betsson,Betsson,h2h,Draw,3.57
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,nordicbet,Nordic Bet,h2h,Bournemouth,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,nordicbet,Nordic Bet,h2h,Tottenham Hotspur,2.12
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,nordicbet,Nordic Bet,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h,Bournemouth,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h,Tottenham Hotspur,2.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h_lay,Bournemouth,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h_lay,Tottenham Hotspur,2.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,matchbook,Matchbook,h2h_lay,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_de,Winamax (DE),h2h,Brentford,1.74
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_de,Winamax (DE),h2h,Ipswich Town,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_de,Winamax (DE),h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,mybookieag,MyBookie.ag,h2h,Brentford,1.76
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,mybookieag,MyBookie.ag,h2h,Ipswich Town,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,mybookieag,MyBookie.ag,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_fr,Unibet (FR),h2h,Brentford,1.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_fr,Unibet (FR),h2h,Ipswich Town,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_fr,Unibet (FR),h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,onexbet,1xBet,h2h,Brentford,1.86
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,onexbet,1xBet,h2h,Ipswich Town,4.37
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,onexbet,1xBet,h2h,Draw,4.03
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,sport888,888sport,h2h,Brentford,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,sport888,888sport,h2h,Ipswich Town,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,sport888,888sport,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_fr,Winamax (FR),h2h,Brentford,1.72
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_fr,Winamax (FR),h2h,Ipswich Town,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,winamax_fr,Winamax (FR),h2h,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,marathonbet,Marathon Bet,h2h,Brentford,1.81
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,marathonbet,Marathon Bet,h2h,Ipswich Town,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,marathonbet,Marathon Bet,h2h,Draw,3.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betclic_fr,Betclic (FR),h2h,Brentford,1.71
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betclic_fr,Betclic (FR),h2h,Ipswich Town,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betclic_fr,Betclic (FR),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h,Brentford,1.84
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h,Ipswich Town,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h_lay,Brentford,1.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h_lay,Ipswich Town,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betfair_ex_eu,Betfair,h2h_lay,Draw,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,williamhill,William Hill,h2h,Brentford,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,williamhill,William Hill,h2h,Ipswich Town,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,williamhill,William Hill,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,tipico_de,Tipico,h2h,Brentford,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,tipico_de,Tipico,h2h,Ipswich Town,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,tipico_de,Tipico,h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,Pinnacle,h2h,Brentford,1.81
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,Pinnacle,h2h,Ipswich Town,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pinnacle,Pinnacle,h2h,Draw,4.07
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,leovegas_se,LeoVegas (SE),h2h,Brentford,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,leovegas_se,LeoVegas (SE),h2h,Ipswich Town,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,leovegas_se,LeoVegas (SE),h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pmu_fr,PMU (FR),h2h,Brentford,1.73
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pmu_fr,PMU (FR),h2h,Ipswich Town,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,pmu_fr,PMU (FR),h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_se,Unibet (SE),h2h,Brentford,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_se,Unibet (SE),h2h,Ipswich Town,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_se,Unibet (SE),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_nl,Unibet (NL),h2h,Brentford,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_nl,Unibet (NL),h2h,Ipswich Town,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,unibet_nl,Unibet (NL),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,nordicbet,Nordic Bet,h2h,Brentford,1.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,nordicbet,Nordic Bet,h2h,Ipswich Town,4.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,nordicbet,Nordic Bet,h2h,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betsson,Betsson,h2h,Brentford,1.79
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betsson,Betsson,h2h,Ipswich Town,4.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,betsson,Betsson,h2h,Draw,3.93
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h,Brentford,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h,Ipswich Town,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h_lay,Brentford,1.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h_lay,Ipswich Town,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,matchbook,Matchbook,h2h_lay,Draw,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betclic_fr,Betclic (FR),h2h,Brighton and Hove Albion,1.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betclic_fr,Betclic (FR),h2h,Fulham,3.37
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betclic_fr,Betclic (FR),h2h,Draw,3.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,sport888,888sport,h2h,Brighton and Hove Albion,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,sport888,888sport,h2h,Fulham,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,sport888,888sport,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_fr,Winamax (FR),h2h,Brighton and Hove Albion,1.98
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_fr,Winamax (FR),h2h,Fulham,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_fr,Winamax (FR),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,marathonbet,Marathon Bet,h2h,Brighton and Hove Albion,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,marathonbet,Marathon Bet,h2h,Fulham,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,marathonbet,Marathon Bet,h2h,Draw,3.62
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,onexbet,1xBet,h2h,Brighton and Hove Albion,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,onexbet,1xBet,h2h,Fulham,3.78
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,onexbet,1xBet,h2h,Draw,3.71
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_de,Winamax (DE),h2h,Brighton and Hove Albion,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_de,Winamax (DE),h2h,Fulham,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,winamax_de,Winamax (DE),h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_fr,Unibet (FR),h2h,Brighton and Hove Albion,1.98
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_fr,Unibet (FR),h2h,Fulham,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_fr,Unibet (FR),h2h,Draw,3.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,williamhill,William Hill,h2h,Brighton and Hove Albion,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,williamhill,William Hill,h2h,Fulham,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,williamhill,William Hill,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,mybookieag,MyBookie.ag,h2h,Brighton and Hove Albion,2.03
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,mybookieag,MyBookie.ag,h2h,Fulham,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,mybookieag,MyBookie.ag,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h,Brighton and Hove Albion,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h,Fulham,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h_lay,Brighton and Hove Albion,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h_lay,Fulham,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betfair_ex_eu,Betfair,h2h_lay,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,tipico_de,Tipico,h2h,Brighton and Hove Albion,1.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,tipico_de,Tipico,h2h,Fulham,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,tipico_de,Tipico,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,Pinnacle,h2h,Brighton and Hove Albion,1.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,Pinnacle,h2h,Fulham,3.83
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pinnacle,Pinnacle,h2h,Draw,3.58
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_nl,Unibet (NL),h2h,Brighton and Hove Albion,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_nl,Unibet (NL),h2h,Fulham,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_nl,Unibet (NL),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_se,Unibet (SE),h2h,Brighton and Hove Albion,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_se,Unibet (SE),h2h,Fulham,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,unibet_se,Unibet (SE),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pmu_fr,PMU (FR),h2h,Brighton and Hove Albion,1.93
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pmu_fr,PMU (FR),h2h,Fulham,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,pmu_fr,PMU (FR),h2h,Draw,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,leovegas_se,LeoVegas (SE),h2h,Brighton and Hove Albion,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,leovegas_se,LeoVegas (SE),h2h,Fulham,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,leovegas_se,LeoVegas (SE),h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betsson,Betsson,h2h,Brighton and Hove Albion,1.99
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betsson,Betsson,h2h,Fulham,3.69
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,betsson,Betsson,h2h,Draw,3.57
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,nordicbet,Nordic Bet,h2h,Brighton and Hove Albion,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,nordicbet,Nordic Bet,h2h,Fulham,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,nordicbet,Nordic Bet,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h,Brighton and Hove Albion,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h,Fulham,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h,Draw,3.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h_lay,Brighton and Hove Albion,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h_lay,Fulham,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,matchbook,Matchbook,h2h_lay,Draw,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_fr,Winamax (FR),h2h,Everton,1.78
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_fr,Winamax (FR),h2h,Sunderland,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_fr,Winamax (FR),h2h,Draw,3.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,williamhill,William Hill,h2h,Everton,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,williamhill,William Hill,h2h,Sunderland,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,williamhill,William Hill,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,sport888,888sport,h2h,Everton,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,sport888,888sport,h2h,Sunderland,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,sport888,888sport,h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,marathonbet,Marathon Bet,h2h,Everton,1.89
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,marathonbet,Marathon Bet,h2h,Sunderland,4.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,marathonbet,Marathon Bet,h2h,Draw,3.52
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_de,Winamax (DE),h2h,Everton,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_de,Winamax (DE),h2h,Sunderland,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,winamax_de,Winamax (DE),h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_fr,Unibet (FR),h2h,Everton,1.72
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_fr,Unibet (FR),h2h,Sunderland,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_fr,Unibet (FR),h2h,Draw,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,onexbet,1xBet,h2h,Everton,1.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,onexbet,1xBet,h2h,Sunderland,4.46
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,onexbet,1xBet,h2h,Draw,3.62
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,mybookieag,MyBookie.ag,h2h,Everton,1.81
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,mybookieag,MyBookie.ag,h2h,Sunderland,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,mybookieag,MyBookie.ag,h2h,Draw,3.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betclic_fr,Betclic (FR),h2h,Everton,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betclic_fr,Betclic (FR),h2h,Sunderland,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betclic_fr,Betclic (FR),h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h,Everton,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h,Sunderland,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h_lay,Everton,1.89
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h_lay,Sunderland,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betfair_ex_eu,Betfair,h2h_lay,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,tipico_de,Tipico,h2h,Everton,1.77
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,tipico_de,Tipico,h2h,Sunderland,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,tipico_de,Tipico,h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,Pinnacle,h2h,Everton,1.86
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,Pinnacle,h2h,Sunderland,4.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pinnacle,Pinnacle,h2h,Draw,3.53
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_se,Unibet (SE),h2h,Everton,1.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_se,Unibet (SE),h2h,Sunderland,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_se,Unibet (SE),h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pmu_fr,PMU (FR),h2h,Everton,1.74
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pmu_fr,PMU (FR),h2h,Sunderland,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,pmu_fr,PMU (FR),h2h,Draw,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,leovegas_se,LeoVegas (SE),h2h,Everton,1.83
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,leovegas_se,LeoVegas (SE),h2h,Sunderland,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,leovegas_se,LeoVegas (SE),h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_nl,Unibet (NL),h2h,Everton,1.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_nl,Unibet (NL),h2h,Sunderland,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,unibet_nl,Unibet (NL),h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betsson,Betsson,h2h,Everton,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betsson,Betsson,h2h,Sunderland,4.53
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,betsson,Betsson,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,nordicbet,Nordic Bet,h2h,Everton,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,nordicbet,Nordic Bet,h2h,Sunderland,4.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,nordicbet,Nordic Bet,h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h,Everton,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h,Sunderland,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h_lay,Everton,1.89
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h_lay,Sunderland,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,matchbook,Matchbook,h2h_lay,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,Pinnacle,h2h,Hull City,5.21
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,Pinnacle,h2h,Liverpool,1.59
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pinnacle,Pinnacle,h2h,Draw,4.32
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,onexbet,1xBet,h2h,Hull City,5.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,onexbet,1xBet,h2h,Liverpool,1.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,onexbet,1xBet,h2h,Draw,4.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,sport888,888sport,h2h,Hull City,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,sport888,888sport,h2h,Liverpool,1.57
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,sport888,888sport,h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,marathonbet,Marathon Bet,h2h,Hull City,5.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,marathonbet,Marathon Bet,h2h,Liverpool,1.61
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,marathonbet,Marathon Bet,h2h,Draw,4.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_de,Winamax (DE),h2h,Hull City,4.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_de,Winamax (DE),h2h,Liverpool,1.54
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_de,Winamax (DE),h2h,Draw,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,williamhill,William Hill,h2h,Hull City,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,williamhill,William Hill,h2h,Liverpool,1.57
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,williamhill,William Hill,h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_fr,Winamax (FR),h2h,Hull City,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_fr,Winamax (FR),h2h,Liverpool,1.52
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,winamax_fr,Winamax (FR),h2h,Draw,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_fr,Unibet (FR),h2h,Hull City,4.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_fr,Unibet (FR),h2h,Liverpool,1.49
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_fr,Unibet (FR),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,mybookieag,MyBookie.ag,h2h,Hull City,5.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,mybookieag,MyBookie.ag,h2h,Liverpool,1.56
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,mybookieag,MyBookie.ag,h2h,Draw,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,tipico_de,Tipico,h2h,Hull City,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,tipico_de,Tipico,h2h,Liverpool,1.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,tipico_de,Tipico,h2h,Draw,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betclic_fr,Betclic (FR),h2h,Hull City,4.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betclic_fr,Betclic (FR),h2h,Liverpool,1.51
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betclic_fr,Betclic (FR),h2h,Draw,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h,Hull City,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h,Liverpool,1.64
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h,Draw,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h_lay,Hull City,5.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h_lay,Liverpool,1.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betfair_ex_eu,Betfair,h2h_lay,Draw,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_nl,Unibet (NL),h2h,Hull City,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_nl,Unibet (NL),h2h,Liverpool,1.64
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_nl,Unibet (NL),h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_se,Unibet (SE),h2h,Hull City,5.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_se,Unibet (SE),h2h,Liverpool,1.64
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,unibet_se,Unibet (SE),h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pmu_fr,PMU (FR),h2h,Hull City,4.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pmu_fr,PMU (FR),h2h,Liverpool,1.53
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,pmu_fr,PMU (FR),h2h,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,leovegas_se,LeoVegas (SE),h2h,Hull City,5.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,leovegas_se,LeoVegas (SE),h2h,Liverpool,1.61
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,leovegas_se,LeoVegas (SE),h2h,Draw,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betsson,Betsson,h2h,Hull City,5.61
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betsson,Betsson,h2h,Liverpool,1.56
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,betsson,Betsson,h2h,Draw,4.31
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,nordicbet,Nordic Bet,h2h,Hull City,5.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,nordicbet,Nordic Bet,h2h,Liverpool,1.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,nordicbet,Nordic Bet,h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h,Hull City,5.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h,Liverpool,1.64
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h,Draw,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h_lay,Hull City,5.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h_lay,Liverpool,1.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,matchbook,Matchbook,h2h_lay,Draw,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,Pinnacle,h2h,Manchester City,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,Pinnacle,h2h,Newcastle United,3.88
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pinnacle,Pinnacle,h2h,Draw,4.11
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,onexbet,1xBet,h2h,Manchester City,1.92
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,onexbet,1xBet,h2h,Newcastle United,3.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,onexbet,1xBet,h2h,Draw,4.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,sport888,888sport,h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,sport888,888sport,h2h,Newcastle United,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,sport888,888sport,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,marathonbet,Marathon Bet,h2h,Manchester City,1.87
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,marathonbet,Marathon Bet,h2h,Newcastle United,3.84
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,marathonbet,Marathon Bet,h2h,Draw,4.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_de,Winamax (DE),h2h,Manchester City,1.78
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_de,Winamax (DE),h2h,Newcastle United,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_de,Winamax (DE),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,williamhill,William Hill,h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,williamhill,William Hill,h2h,Newcastle United,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,williamhill,William Hill,h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_fr,Winamax (FR),h2h,Manchester City,1.76
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_fr,Winamax (FR),h2h,Newcastle United,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,winamax_fr,Winamax (FR),h2h,Draw,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_fr,Unibet (FR),h2h,Manchester City,1.73
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_fr,Unibet (FR),h2h,Newcastle United,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_fr,Unibet (FR),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,mybookieag,MyBookie.ag,h2h,Manchester City,1.81
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,mybookieag,MyBookie.ag,h2h,Newcastle United,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,mybookieag,MyBookie.ag,h2h,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,tipico_de,Tipico,h2h,Manchester City,1.77
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,tipico_de,Tipico,h2h,Newcastle United,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,tipico_de,Tipico,h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betclic_fr,Betclic (FR),h2h,Manchester City,1.76
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betclic_fr,Betclic (FR),h2h,Newcastle United,3.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betclic_fr,Betclic (FR),h2h,Draw,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h,Manchester City,1.89
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h,Newcastle United,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h_lay,Manchester City,1.97
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h_lay,Newcastle United,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betfair_ex_eu,Betfair,h2h_lay,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_nl,Unibet (NL),h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_nl,Unibet (NL),h2h,Newcastle United,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_nl,Unibet (NL),h2h,Draw,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pmu_fr,PMU (FR),h2h,Manchester City,1.72
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pmu_fr,PMU (FR),h2h,Newcastle United,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,pmu_fr,PMU (FR),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_se,Unibet (SE),h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_se,Unibet (SE),h2h,Newcastle United,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,unibet_se,Unibet (SE),h2h,Draw,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,leovegas_se,LeoVegas (SE),h2h,Manchester City,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,leovegas_se,LeoVegas (SE),h2h,Newcastle United,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,leovegas_se,LeoVegas (SE),h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betsson,Betsson,h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betsson,Betsson,h2h,Newcastle United,3.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,betsson,Betsson,h2h,Draw,3.98
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,nordicbet,Nordic Bet,h2h,Manchester City,1.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,nordicbet,Nordic Bet,h2h,Newcastle United,3.85
+2026-12-19T19:49:51.716869+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,nordicbet,Nordic Bet,h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pinnacle,Pinnacle,h2h,Chelsea,1.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pinnacle,Pinnacle,h2h,Coventry City,4.33
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pinnacle,Pinnacle,h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_fr,Winamax (FR),h2h,Chelsea,1.64
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_fr,Winamax (FR),h2h,Coventry City,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_fr,Winamax (FR),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,onexbet,1xBet,h2h,Chelsea,1.83
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,onexbet,1xBet,h2h,Coventry City,4.26
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,onexbet,1xBet,h2h,Draw,4.26
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,sport888,888sport,h2h,Chelsea,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,sport888,888sport,h2h,Coventry City,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,sport888,888sport,h2h,Draw,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,marathonbet,Marathon Bet,h2h,Chelsea,1.78
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,marathonbet,Marathon Bet,h2h,Coventry City,4.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,marathonbet,Marathon Bet,h2h,Draw,4.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_de,Winamax (DE),h2h,Chelsea,1.66
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_de,Winamax (DE),h2h,Coventry City,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,winamax_de,Winamax (DE),h2h,Draw,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,williamhill,William Hill,h2h,Chelsea,1.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,williamhill,William Hill,h2h,Coventry City,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,williamhill,William Hill,h2h,Draw,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_fr,Unibet (FR),h2h,Chelsea,1.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_fr,Unibet (FR),h2h,Coventry City,4.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_fr,Unibet (FR),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,mybookieag,MyBookie.ag,h2h,Chelsea,1.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,mybookieag,MyBookie.ag,h2h,Coventry City,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,mybookieag,MyBookie.ag,h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,tipico_de,Tipico,h2h,Chelsea,1.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,tipico_de,Tipico,h2h,Coventry City,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,tipico_de,Tipico,h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betclic_fr,Betclic (FR),h2h,Chelsea,1.63
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betclic_fr,Betclic (FR),h2h,Coventry City,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betclic_fr,Betclic (FR),h2h,Draw,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h,Chelsea,1.74
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h,Coventry City,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h,Draw,4.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h_lay,Chelsea,1.82
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h_lay,Coventry City,4.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betfair_ex_eu,Betfair,h2h_lay,Draw,4.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_nl,Unibet (NL),h2h,Chelsea,1.73
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_nl,Unibet (NL),h2h,Coventry City,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_nl,Unibet (NL),h2h,Draw,4.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pmu_fr,PMU (FR),h2h,Chelsea,1.61
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pmu_fr,PMU (FR),h2h,Coventry City,4.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,pmu_fr,PMU (FR),h2h,Draw,3.9
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_se,Unibet (SE),h2h,Chelsea,1.73
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_se,Unibet (SE),h2h,Coventry City,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,unibet_se,Unibet (SE),h2h,Draw,4.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,leovegas_se,LeoVegas (SE),h2h,Chelsea,1.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,leovegas_se,LeoVegas (SE),h2h,Coventry City,4.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,leovegas_se,LeoVegas (SE),h2h,Draw,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betsson,Betsson,h2h,Chelsea,1.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betsson,Betsson,h2h,Coventry City,4.56
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,betsson,Betsson,h2h,Draw,4.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,nordicbet,Nordic Bet,h2h,Chelsea,1.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,nordicbet,Nordic Bet,h2h,Coventry City,4.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,nordicbet,Nordic Bet,h2h,Draw,4.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pinnacle,Pinnacle,h2h,Manchester United,2.12
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pinnacle,Pinnacle,h2h,Nottingham Forest,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pinnacle,Pinnacle,h2h,Draw,3.67
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,onexbet,1xBet,h2h,Manchester United,2.17
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,onexbet,1xBet,h2h,Nottingham Forest,3.53
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,onexbet,1xBet,h2h,Draw,3.69
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,sport888,888sport,h2h,Manchester United,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,sport888,888sport,h2h,Nottingham Forest,3.25
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,sport888,888sport,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,marathonbet,Marathon Bet,h2h,Manchester United,2.11
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,marathonbet,Marathon Bet,h2h,Nottingham Forest,3.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,marathonbet,Marathon Bet,h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_de,Winamax (DE),h2h,Manchester United,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_de,Winamax (DE),h2h,Nottingham Forest,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_de,Winamax (DE),h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_fr,Winamax (FR),h2h,Manchester United,2.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_fr,Winamax (FR),h2h,Nottingham Forest,3.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,winamax_fr,Winamax (FR),h2h,Draw,3.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_fr,Unibet (FR),h2h,Manchester United,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_fr,Unibet (FR),h2h,Nottingham Forest,2.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_fr,Unibet (FR),h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,mybookieag,MyBookie.ag,h2h,Manchester United,2.08
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,mybookieag,MyBookie.ag,h2h,Nottingham Forest,3.18
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,mybookieag,MyBookie.ag,h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,tipico_de,Tipico,h2h,Manchester United,2.05
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,tipico_de,Tipico,h2h,Nottingham Forest,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,tipico_de,Tipico,h2h,Draw,3.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betclic_fr,Betclic (FR),h2h,Manchester United,2.02
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betclic_fr,Betclic (FR),h2h,Nottingham Forest,3.15
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betclic_fr,Betclic (FR),h2h,Draw,3.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,williamhill,William Hill,h2h,Manchester United,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,williamhill,William Hill,h2h,Nottingham Forest,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,williamhill,William Hill,h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h,Manchester United,2.16
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h,Nottingham Forest,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h_lay,Manchester United,2.22
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h_lay,Nottingham Forest,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betfair_ex_eu,Betfair,h2h_lay,Draw,3.95
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,leovegas_se,LeoVegas (SE),h2h,Manchester United,2.07
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,leovegas_se,LeoVegas (SE),h2h,Nottingham Forest,3.3
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,leovegas_se,LeoVegas (SE),h2h,Draw,3.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_nl,Unibet (NL),h2h,Manchester United,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_nl,Unibet (NL),h2h,Nottingham Forest,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_nl,Unibet (NL),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_se,Unibet (SE),h2h,Manchester United,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_se,Unibet (SE),h2h,Nottingham Forest,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,unibet_se,Unibet (SE),h2h,Draw,3.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pmu_fr,PMU (FR),h2h,Manchester United,1.94
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pmu_fr,PMU (FR),h2h,Nottingham Forest,3.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,pmu_fr,PMU (FR),h2h,Draw,3.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,nordicbet,Nordic Bet,h2h,Manchester United,2.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,nordicbet,Nordic Bet,h2h,Nottingham Forest,3.35
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,nordicbet,Nordic Bet,h2h,Draw,3.65
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betsson,Betsson,h2h,Manchester United,2.09
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betsson,Betsson,h2h,Nottingham Forest,3.34
+2026-12-19T19:49:51.716869+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,betsson,Betsson,h2h,Draw,3.66
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pinnacle,Pinnacle,h2h,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pinnacle,Pinnacle,h2h,Crystal Palace,6.69
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pinnacle,Pinnacle,h2h,Draw,4.77
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,onexbet,1xBet,h2h,Arsenal,1.48
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,onexbet,1xBet,h2h,Crystal Palace,7.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,onexbet,1xBet,h2h,Draw,4.88
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,sport888,888sport,h2h,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,sport888,888sport,h2h,Crystal Palace,6.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,sport888,888sport,h2h,Draw,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,marathonbet,Marathon Bet,h2h,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,marathonbet,Marathon Bet,h2h,Crystal Palace,7.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,marathonbet,Marathon Bet,h2h,Draw,4.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_de,Winamax (DE),h2h,Arsenal,1.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_de,Winamax (DE),h2h,Crystal Palace,5.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_de,Winamax (DE),h2h,Draw,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_fr,Winamax (FR),h2h,Arsenal,1.41
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_fr,Winamax (FR),h2h,Crystal Palace,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,winamax_fr,Winamax (FR),h2h,Draw,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_fr,Unibet (FR),h2h,Arsenal,1.37
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_fr,Unibet (FR),h2h,Crystal Palace,5.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_fr,Unibet (FR),h2h,Draw,4.4
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,mybookieag,MyBookie.ag,h2h,Arsenal,1.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,mybookieag,MyBookie.ag,h2h,Crystal Palace,6.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,mybookieag,MyBookie.ag,h2h,Draw,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,tipico_de,Tipico,h2h,Arsenal,1.42
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,tipico_de,Tipico,h2h,Crystal Palace,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,tipico_de,Tipico,h2h,Draw,4.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betclic_fr,Betclic (FR),h2h,Arsenal,1.39
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betclic_fr,Betclic (FR),h2h,Crystal Palace,6.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betclic_fr,Betclic (FR),h2h,Draw,4.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h,Arsenal,1.47
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h,Crystal Palace,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h,Draw,4.8
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h_lay,Arsenal,1.55
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h_lay,Crystal Palace,9.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betfair_ex_eu,Betfair,h2h_lay,Draw,5.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_nl,Unibet (NL),h2h,Arsenal,1.47
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_nl,Unibet (NL),h2h,Crystal Palace,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_nl,Unibet (NL),h2h,Draw,4.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pmu_fr,PMU (FR),h2h,Arsenal,1.38
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pmu_fr,PMU (FR),h2h,Crystal Palace,6.1
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,pmu_fr,PMU (FR),h2h,Draw,4.2
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_se,Unibet (SE),h2h,Arsenal,1.47
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_se,Unibet (SE),h2h,Crystal Palace,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,unibet_se,Unibet (SE),h2h,Draw,4.75
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,leovegas_se,LeoVegas (SE),h2h,Arsenal,1.43
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,leovegas_se,LeoVegas (SE),h2h,Crystal Palace,7.0
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,leovegas_se,LeoVegas (SE),h2h,Draw,4.6
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,williamhill,William Hill,h2h,Arsenal,1.44
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,williamhill,William Hill,h2h,Crystal Palace,6.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,williamhill,William Hill,h2h,Draw,4.5
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betsson,Betsson,h2h,Arsenal,1.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betsson,Betsson,h2h,Crystal Palace,6.71
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,betsson,Betsson,h2h,Draw,4.68
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,nordicbet,Nordic Bet,h2h,Arsenal,1.45
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,nordicbet,Nordic Bet,h2h,Crystal Palace,6.7
+2026-12-19T19:49:51.716869+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,nordicbet,Nordic Bet,h2h,Draw,4.7
